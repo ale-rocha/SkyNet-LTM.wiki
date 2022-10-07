@@ -2,11 +2,9 @@
 This is a project of the National Institute of Astrophysics, Optics, and Electronics
 Puebla, México.
 
-This is the SkyNet project repository. A neuron-based deep neural network
-Bidirectional LSTMs for astronomical image processing in serial format
-of time.
+This is the SkyNet project repository. A deep neural network based on bidirectional LSTMs cells
+for astronomical image processing in time series format.
 
-
-Full details on implementation and results can be found at:
+Full details about implementation and results can be found at:
 https://iopscience.iop.org/article/10.3847/1538-4365/ac5259
 
